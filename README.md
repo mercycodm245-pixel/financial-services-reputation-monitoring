@@ -1,1 +1,1 @@
-# Financial Services Reputation Monitoring
+Blockchain solution designed to protect brand reputation through real-time online monitoring, sentiment analysis, and crisis response capabilities. This smart contract enables financial services firms to track brand mentions, analyze sentiment trends, and log crisis alerts with severity levels and status tracking. The system maintains a comprehensive audit trail of reputation metrics and enables immediate crisis notification and status management for rapid response coordination.
